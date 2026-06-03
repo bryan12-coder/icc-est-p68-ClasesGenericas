@@ -1,0 +1,32 @@
+package models;
+
+public class Caja<T> {
+    private T objeto;
+
+    public void guardar(T objeto){
+        this.objeto=objeto;
+    }
+
+    public T obtener(){
+        return objeto;
+    }
+    //Setter y getters
+
+    public T getObjeto() {
+        return objeto;
+    }
+
+    public void setObjeto(T objeto) {
+        this.objeto = objeto;
+    }
+
+    @Override
+    public String toString() {
+        return "Caja [objeto=" + objeto + "]";
+    }
+    
+
+    
+    
+    
+}

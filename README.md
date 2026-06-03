@@ -1,18 +1,19 @@
-## Getting Started
+#Práctica: Clases Genéricas en Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Datos del Estudiante
 
-## Folder Structure
+**Nombre:** [Bryam Fabian Collaguazo Vargas)
 
-The workspace contains two folders by default, where:
+**Curso:** [Grupo 3)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+**Fecha:** [02/06/2026
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## 1. Implementación de Caja<T> y Par<K, V>
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+**Fecha:** [Fecha en la que se realizó la práctica)
 
-## Dependency Management
+**Descripción:** En esta práctica se implementaron las clases genéricas Caja<T> y Par<K, V> dentro del paquete models. En estas clases nos permitieron obtener varios tipos de datos para asignarlos un valor.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+
+![alt text](image-1.png)
+![alt text](image-2.png)
